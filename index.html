@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document </title>
+</head>
+<body>
+    <form action="http://www.myserver.gr/comments.php" method="post">
+        <fieldset>
+            <legend>نموذج ميمونة منصور الايداء   الخاص</legend>
+            <p>اسم المستخدم:</p>
+            <input type="text" name="username" required>
+
+            <p>كلمة المرور:</p>
+            <input type="password" name="password" required>
+            <p>البريد الإلكتروني:</p>
+            <input type="email" name="email" required>
+            <p>الجنس:</p>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">ذكر</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">أنثى</label>
+            <p>ملاحظتك:</p>
+            <textarea name="comment" placeholder="اكتب ملاحظتك هنا"></textarea>
+            <br><br>
+            <input type="submit" value="إرسال">
+        </fieldset>
+    </form>
+</body>
+</html>
